@@ -1,0 +1,10 @@
+summary {cursor: pointer; 
+         color: #555555; 
+         font-size:0.65em; 
+         background-color: #f8f8f8;
+         padding: 1px;
+         margin-top:0em;
+         margin-bottom:0em;}
+summary::marker {color:#555555;font-size:0.65em;}
+hr{margin-bottom:1em;margin-top:1em;}
+details {font-size:0.8em;}
